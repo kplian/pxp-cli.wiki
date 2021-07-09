@@ -28,6 +28,8 @@ Welcome to the pxp-cli wiki!
     $ pxp
 
   Options
+    --newBackend,  -b  Generate new backend project pxp-nd
+     --newUi,       -u  Generate new UI project pxp-ui
     --entity,     -e  Generate model pxp-nd from database
     --newEntity, -ne  Generate new entity file
     --controller, -c  Generate controller pxp-nd
