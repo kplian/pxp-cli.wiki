@@ -36,13 +36,13 @@ Welcome to the pxp-cli wiki!
     --relation,   -r  Generate model relations pxp-nd
      --grid,       -g  Generate Grid for pxp-ui
      --form,       -f  Generate Form for pxp-ui
+     --version,     -v  Current version for pxp-cli
 
   Examples
     $ pxp --entity
 ```
-- To update pxp-cli in the console we use this command.
+- to have the latest version run this command.
 
 	`npm install -g cli-pxp@latest`
 
-- We can use the generator to create entity, newEntity, controller, relation, grid and form.
-Having created our component in the generator, it will go to our downloads folder, there we can see the generated component.
+- You can use the generator to create new backend, new ui, entity, new entity, controller, relation, grid, form and see the version.
