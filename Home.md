@@ -48,11 +48,11 @@ you can check your configuration on your computer.
   Examples
     $ pxp --entity
 ```
-- to have the latest version run this command.
+- To have the latest version run this command.
 
 	`npm install -g cli-pxp@latest`
 
-- if you have linux or mac use the following command.
+- If you have linux or mac use the following command.
 
 	`sudo npm install -g cli-pxp@latest`
 
