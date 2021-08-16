@@ -7,8 +7,15 @@ Welcome to the pxp-cli wiki!
 
 	`npm install -g cli-pxp`
 
+- If you have linux or mac, the command to install cli-pxp is as follows.
+
+	`sudo npm install -g cli-pxp`
+
+- In windows if you have any problems with the pxp command, it could be related to a path issue,
+you can check your configuration on your computer.
+
 ## Using PXP-CLI
-- To have more information about what the generator can do, we can run this command.
+- To get more information about the generator, run this command.
 
 	`pxp --help`
 
@@ -45,4 +52,15 @@ Welcome to the pxp-cli wiki!
 
 	`npm install -g cli-pxp@latest`
 
+- if you have linux or mac use the following command.
+
+	`sudo npm install -g cli-pxp@latest`
+
 - You can use the generator to create new backend, new ui, entity, new entity, controller, relation, grid, form and see the version.
+- To install a new instance of PXP-ND please follow this link.
+ 
+ https://github.com/kplian/pxp-nd/wiki/Installation-@pxp-nd
+
+- To install a new instance of PXP-UI please follow this link.
+
+ https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui-with-pxp-cli
