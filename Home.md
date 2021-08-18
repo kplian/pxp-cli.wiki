@@ -59,7 +59,7 @@ you can check your configuration on your computer.
 - You can use the generator to create new backend, new ui, entity, new entity, controller, relation, grid, form and see the version.
 - To install a new instance of PXP-ND please follow this link.
  
- https://github.com/kplian/pxp-nd/wiki/Installation-@pxp-nd
+ https://github.com/kplian/pxp-nd/wiki/Installation-pxp-nd
 
 - To install a new instance of PXP-UI please follow this link.
 
