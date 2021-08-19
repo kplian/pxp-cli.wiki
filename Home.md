@@ -63,4 +63,4 @@ you can check your configuration on your computer.
 
 - To install a new instance of PXP-UI please follow this link.
 
- https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui-with-pxp-cli
+ https://github.com/kplian/pxp-ui/wiki/Install-pxp-ui
