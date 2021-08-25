@@ -22,12 +22,13 @@ you can check your configuration on your computer.
 - This is what will appear on the console.
 
 ```
-  _ ____  ___ __         __ _  ___ _ __   ___ _ __ __ _| |_ ___  _ __ 
- | '_ \ \/ / '_ \ _____ / _` |/ _ \ '_ \ / _ \ '__/ _` | __/ _ \| '__|
- | |_) >  <| |_) |_____| (_| |  __/ | | |  __/ | | (_| | || (_) | |   
- | .__/_/\_\ .__/       \__, |\___|_| |_|\___|_|  \__,_|\__\___/|_|   
- |_|       |_|          |___/
-=======================================================================
+       _ _
+   ___| (_)          _ ____  ___ __  
+  / __| | |  _____  | '_ \ \/ / '_ \ 
+ | (__| | | |_____| | |_) >  <| |_) |
+  \___|_|_|         | .__/_/\_\ .__/ 
+                    |_|       |_|    
+======================================
 
   Generator for pxp-ui and pxp-nd
 
@@ -36,13 +37,16 @@ you can check your configuration on your computer.
 
   Options
     --newBackend,  -b  Generate new backend project pxp-nd
+    --entity,      -e  Generate model pxp-nd from database
+    --newEntity,   -n  Generate new entity file
+    --controller,  -c  Generate controller pxp-nd
+    --relation,    -r  Generate model relations pxp-nd
+        *** PXP UI ***
+
      --newUi,       -u  Generate new UI project pxp-ui
-    --entity,     -e  Generate model pxp-nd from database
-    --newEntity, -ne  Generate new entity file
-    --controller, -c  Generate controller pxp-nd
-    --relation,   -r  Generate model relations pxp-nd
-     --grid,       -g  Generate Grid for pxp-ui
-     --form,       -f  Generate Form for pxp-ui
+     --grid,        -g  Generate Grid for pxp-ui
+     --form,        -f  Generate Form for pxp-ui
+     --uiModule,    -m  Generate Module for pxp-ui
      --version,     -v  Current version for pxp-cli
 
   Examples
